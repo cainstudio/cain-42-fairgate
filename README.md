@@ -2,7 +2,7 @@
 
 **Hiring-AI bias audits on the EEOC four-fifths rule, with exact arithmetic.**
 
-**CAIN-42 is an AGI–RSI superorganism on a Byzantine trust fabric. It doesn't read prompts; it gates actions.**
+**CAIN-42 is an experimental research platform for governed recursive self-improvement (RSI). RSI beyond first-order gains is not shown.**
 FairGate is one of the gates. Main repo: [CAIN-42-Superorganism](https://github.com/cainstudio/CAIN-42-Superorganism) · **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL**
 
 Demographic parity difference and disparate impact ratio for automated decision tools — the statistical core of NYC Local Law 144 bias audits. Every number is arithmetic on the records sent; no model, no randomness.
